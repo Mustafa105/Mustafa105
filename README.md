@@ -14,6 +14,12 @@ Master's coursework.
 - **[Monthly sales report](https://github.com/Mustafa105/excel-monthly-sales-report)** (Excel, Power Query): a one-page report that refreshes from SQL Server instead of copy-paste.
 - **[Milan Area C traffic](https://github.com/Mustafa105/milan-area-c-traffic)** (R): is traffic into the city centre back to 2019 levels? (No, still about 15% lower.)
 - **[10K running times](https://github.com/Mustafa105/runners-10k-performance-analysis)** (R, regression): my Master's team hackathon, written up again.
+- **[Python Lab](https://github.com/Mustafa105/python-coursework)** (Python): Master's coursework, from basics to NumPy and Monte Carlo option pricing.
+
+### Thesis and prototypes (built with Claude Code)
+
+- **[Retail Brain](https://github.com/Mustafa105/retail-brain-thesis)**: my Master's thesis. AI agents suggest stock, price, promotion and staffing decisions for a simulated grocery store and explain why, and the manager makes the final call. Study with retail professionals coming soon.
+- **[Skinova](https://github.com/Mustafa105/skinova)**: a phone-first "skin passport" concept for L'Oréal Brandstorm 2027. [Try the demo](https://mustafa105.github.io/skinova/).
 
 ### Tools
 
