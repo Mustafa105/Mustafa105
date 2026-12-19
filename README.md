@@ -1,7 +1,7 @@
 ## Hi, I'm Mustafa 👋
 
 I'm a data analyst based in Milan. I worked 3 years as a Data Analyst at Fridal (FMCG, Egypt),
-mostly on sales reporting, dashboards and checking data quality. Now I work remotely on LMS data
+mostly on sales reporting, dashboards and checking data quality. Now I do SQL reporting and data quality on LMS data remotely
 at University of the People and I'm finishing my Master's in Management of Innovation and Entrepreneurship
 (Digital Innovation track) at Università degli Studi di Milano (graduating spring 2027).
 
