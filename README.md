@@ -11,7 +11,7 @@ that the numbers can be trusted before anyone makes a decision on them.
 
 ### Portfolio
 
-| Project | What it shows | Stack |
+| Project | Info | Stack |
 |---|---|---|
 | [**Retail Sales KPI Analysis**](https://github.com/Mustafa105/retail-sales-kpi-analysis) | 1M+ real sales rows: 12 logged data-quality checks, star schema, KPI views (growth, Pareto, cohorts, returns) and business recommendations | SQL Server · R · Power BI |
 | [**Automated Monthly Sales Report**](https://github.com/Mustafa105/excel-monthly-sales-report) | One-click Excel report fed by Power Query from SQL Server. Every KPI is tested against SQL (24/24 match) | Excel · Power Query · SQL |
