@@ -27,7 +27,7 @@ SQL (SQL Server) · Power BI · Excel (Power Query, pivot tables) · R · Python
 
 ### Languages
 
-English (C2) · Italian (B1)
+English (C2) · Italian (B1, studying for B2)
 
 ### Contact
 
