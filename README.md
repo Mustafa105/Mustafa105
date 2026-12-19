@@ -18,7 +18,7 @@ that the numbers can be trusted before anyone makes a decision on them.
 | [**Milan Area C Traffic**](https://github.com/Mustafa105/milan-area-c-traffic) | Has traffic into Milan's centre recovered since COVID? Comune di Milano open data, gap analysis and a calendar-adjusted regression | R · R Markdown |
 | [**10K Running Performance**](https://github.com/Mustafa105/runners-10k-performance-analysis) | Master's team hackathon, re-analysed: drivers of race time and a model that cuts prediction error by 66% vs a naive baseline | R · regression |
 
-🌐 Portfolio site: **[mustafa105.github.io](https://mustafa105.github.io)**
+🌐 Portfolio site: **[mustafa105.github.io](https://mustafa105.github.io)** · 💼 **[LinkedIn](https://www.linkedin.com/in/mustafa-el-fawal/)**
 
 ### Toolkit
 
