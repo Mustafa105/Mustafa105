@@ -19,7 +19,7 @@ Master's coursework.
 ### Thesis and prototypes (built with Claude Code)
 
 - **[Retail Brain](https://github.com/Mustafa105/retail-brain-thesis)**: my Master's thesis. AI agents suggest stock, price, promotion and staffing decisions for a simulated grocery store and explain why, and the manager makes the final call. Study with retail professionals coming soon.
-- **[Skinova](https://github.com/Mustafa105/skinova)**: a phone-first "skin passport" concept for L'Oréal Brandstorm 2027. [Try the demo](https://mustafa105.github.io/skinova/).
+- **[Skinova](https://github.com/Mustafa105/skinova)**: a phone-first "skin passport". Student team concept from *The Map to L'Oréal Brandstorm*, a collaboration programme between L'Oréal and Università degli Studi di Milano that prepares selected business and cosmetic science students for the Brandstorm 2027 challenge. [Try the demo](https://mustafa105.github.io/skinova/).
 
 ### Tools
 
